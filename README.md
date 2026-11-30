@@ -5,6 +5,12 @@ Repo ini berisi dua sketch Arduino untuk sensor ultrasonik HC-SR04:
 - [UltrasonicBuzzer](./UltrasonicBuzzer/UltrasonicBuzzer.ino) — membunyikan buzzer berdasarkan hasil pengukuran jarak.
 - [TelegramObstacleAlert](./TelegramObstacleAlert/TelegramObstacleAlert.ino) — mengirim notifikasi Telegram saat ada halangan dalam jarak 150 cm.
 
+## Dokumentasi
+
+Contoh prototipe dan notifikasi Telegram:
+
+![Prototipe sensor ultrasonik dan contoh notifikasi Telegram](./images/prototype-documentation.png)
+
 ## Komponen
 
 - Board Arduino yang kompatibel untuk sketch buzzer, atau ESP8266 NodeMCU untuk sketch Telegram
